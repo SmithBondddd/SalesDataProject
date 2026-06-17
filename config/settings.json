@@ -1,0 +1,13 @@
+{
+    "system": {
+        "env": "dev",
+        "project_name": "SalesDataProject"
+    },
+    "paths": {
+        "raw_dir": "data/raw",
+        "output_dir": "data/output"
+    },
+    "logging": {
+        "level": "INFO"
+    }
+}

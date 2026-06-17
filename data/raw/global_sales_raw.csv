@@ -1,0 +1,12 @@
+transaction_id,order_date,region,product_name,quantity,unit_price,order_status
+TXN-1001,2023-10-01,North America,Wireless Mouse,2,$25.50,Completed
+TXN-1002,2023/10/01,Europe,Gaming Keyboard,1,€120.00,completed
+TXN-1003,10-02-2023,North America,HD Monitor,1,$300.00,Canceled
+TXN-1001,2023-10-01,North America,Wireless Mouse,2,$25.50,Completed
+TXN-1004,2023-10-03,Asia,USB-C Hub,-1,¥150.00,Refunded
+TXN-1005,2023-10-03,North America,Webcam,3,$45.00,COMPLETED
+TXN-1006,2023-10-04,Europe,Gaming Keyboard,2,120.00,Completed
+,2023-10-05,Asia,Wireless Mouse,10,25.50,Completed
+TXN-1008,2023-10-06,North America,HD Monitor,0,$300.00,Completed
+TXN-1009,2023-10-06,Europe,USB-C Hub,1,,completed
+TXN-1010,2023-10-07,Asia,HD Monitor,2,300,Pending

@@ -1,0 +1,17 @@
+# 1. 忽略运行产生的日志文件，但允许跟踪 logs 文件夹本身
+logs/*.log
+
+# 2. 忽略生成的 Excel 报表和专属文件夹，但允许跟踪原始数据
+data/output/*
+
+# 3. 忽略 Python 运行时产生的缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 4. 忽略本地 IDE 的隐藏文件
+.spyderproject
+.vscode/
+.idea/
+.DS_Store
