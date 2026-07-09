@@ -7,6 +7,14 @@ class SalesDataEngine:
         # 将文件读入并赋值给属性df
         self.df = pd.read_csv(file_path, header=0, sep=',')
         self.cleaned_df = None
+
+    def data_engine(self) -> dict:
+        # 调度器
+        return {
+            "cleaned_data": self.data_processing(),
+            "regional_revenue": self.get_regional_revenue(),
+            "top_product": self.get_top_product_by_region()
+        }
         
         
     def data_processing(self) -> pd.DataFrame:
