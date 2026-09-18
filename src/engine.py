@@ -58,11 +58,4 @@ class SalesDataEngine:
         cleaned_df['revenue_rank'] = cleaned_df.groupby(['region'])['revenue'].rank(method='dense', ascending=False)
         rank_df = cleaned_df[cleaned_df['revenue_rank']==1][['product_name','revenue']]
         return rank_df
-    
-    def data_engine(self) -> dict:
-        # 调度器
-        return {
-            "cleaned_data": self.data_processing(),
-            "regional_revenue": self.get_regional_revenue(),
-            "top_product": self.get_top_product_by_region()
-        }
+
